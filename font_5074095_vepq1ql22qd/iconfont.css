@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5074095 */
+  src: url('iconfont.woff2?t=1764075816338') format('woff2'),
+       url('iconfont.woff?t=1764075816338') format('woff'),
+       url('iconfont.ttf?t=1764075816338') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-dianhua:before {
+  content: "\e6b9";
+}
+
+.icon-jiedai:before {
+  content: "\e610";
+}
+
+.icon-fuwuerji2:before {
+  content: "\e7e0";
+}
+
+.icon-shezhi:before {
+  content: "\e643";
+}
+
+.icon-tuichu:before {
+  content: "\e892";
+}
+
+.icon-yonghuziliao:before {
+  content: "\e91b";
+}
+
+.icon-wode:before {
+  content: "\e62f";
+}
+
+.icon-jurassic_role:before {
+  content: "\e6a2";
+}
+
+.icon-shouye:before {
+  content: "\e8c6";
+}
+
+.icon-xinxiang-01:before {
+  content: "\e60c";
+}
+
+.icon-zichanguanliicongaoliang:before {
+  content: "\e60d";
+}
+
+.icon-bank-card-fill:before {
+  content: "\e7ae";
+}
+

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国家开发银行助学贷款学生在线系统</title>
+    <link rel="icon" href="https://www.csls.cdb.com.cn/favicon.ico">
+    <link rel="stylesheet" href="./font_5074095_vepq1ql22qd/iconfont.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            height: 60px;
+            padding-left: 20px;
+            padding-right: 10px;
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            width: 600px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            background-image: url('./banner.jpg');
+            background-repeat: no-repeat;
+            background-size: contain;
+            margin-top: 10px;
+        }
+
+        .logo-placeholder {
+            width: 40px;
+            height: 40px;
+            background-color: #d9534f;
+            margin-right: 10px;
+        }
+
+        .system-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #d9534f;
+        }
+
+        .user-info {
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+        }
+
+        .user-name {
+            margin-right: 50px;
+        }
+
+        .icons {
+            width: 300px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            /* border: 1px solid #000; */
+        }
+
+        .icon {
+            height: 24px;
+            line-height: 24px;
+        }
+
+        .sidebar {
+            width: 200px;
+            float: left;
+            background-color: #fff;
+            border-right: 1px solid #ddd;
+            min-height: calc(100vh - 60px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            /* text-align: center; */
+        }
+
+        .sidebar-menu {
+            list-style: none;
+        }
+
+        .menu-item {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .menu-item.active {
+            background-color: #d9534f;
+            color: #fff;
+        }
+
+        .menu-item:hover {
+            background-color: #d9534f;
+            color: #fff;
+        }
+
+        .service-info {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .main-content {
+            margin-left: 200px;
+            padding: 20px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .action-buttons {
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            margin-right: 10px;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .btn-red {
+            background-color: #d9534f;
+        }
+
+        .btn-red:hover {
+            background-color: #c9302c;
+        }
+
+        .btn-gray {
+            background-color: #999;
+        }
+
+        .btn-gray:hover {
+            background-color: #777;
+        }
+
+        .loan-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .loan-card {
+            border: 1px solid #ddd;
+            padding: 5px;
+            width: calc(33.333% - 20px);
+            min-width: 280px;
+            height: 280px;
+            box-shadow: 3px 3px 7px #eee;
+            cursor: pointer;
+        }
+
+        .card-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .card-status {
+            color: #d9534f;
+            text-align: center;
+            height: 180px;
+            line-height: 180px;
+            font-weight: bold;
+        }
+
+        .card-info {
+            margin-bottom: 10px;
+        }
+
+        .card-label {
+            display: block;
+            color: #666;
+        }
+
+        .card-amount {
+            font-weight: bold;
+            color: #d9534f;
+            font-size: 20px;
+        }
+
+        .card-actions {
+            display: flex;
+            justify-content: end;
+            margin-top: 20px;
+        }
+
+        .card-btn {
+            padding: 4px 8px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            margin-right: 5px;
+            font-size: 12px;
+        
+        }
+
+        .card-btn.red:hover{
+            background-color: #c9302c;
+        }
+
+        .card-btn.red{
+            background-color: #d9534f;
+            color: #fff;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 160px;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-top: 1px solid #ddd;
+        }
+
+        .service-phone {
+            font-size: 20px;
+            font-weight: bold;
+            color: #d9534f;
+            margin-right: 20px;
+        }
+
+        .service-time {
+            font-size: 12px;
+            color: #666;
+        }
+        .fl{
+            width:360px ;
+            height: 180px;
+            display: flex;
+            justify-content: space-between;
+            margin: auto;
+            text-align: center;
+            align-items: center;
+            background-color: #eee;
+            padding: 30px 40px;
+        }
+        i.big{
+            font-size: 30px;
+            margin-right: 30px;
+        }
+
+        i.ml{
+            margin-right: 10px;
+            margin-left: 5px;
+            font-size: 25px;
+        }
+        .loan-card.text{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        a{
+            text-decoration: none;
+            color: #000;
+        }
+        a.white{
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="logo">
+
+        </div>
+        <div class="user-info">
+            <span class="user-name">欢迎您 **熔</span>
+              <div class="icon"><i class="iconfont big">&#xe60c;</i></div>
+            <div class="icons">
+                <div class="icon icon-setting">
+                    <i class="iconfont">&#xe643;</i>
+                    <span>设置</span>
+                </div>
+                <div class="icon icon-service"><i class="iconfont">&#xe7e0;</i>在线客服</div>
+                <div class="icon icon-logout"><i class="iconfont">&#xe892;</i>退出登录</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <ul class="sidebar-menu">
+            <li class="menu-item"><i class="iconfont">&#xe8c6;</i>首页</li>
+            <li class="menu-item active"><i class="iconfont">&#xe610;</i>我的贷款</li>
+            <li class="menu-item"><i class="iconfont">&#xe91b;</i>个人资料维护</li>
+            <li class="menu-item"><i class="iconfont">&#xe62f;</i>毕业确认申请</li>
+            <li class="menu-item"><i class="iconfont">&#xe60d;</i>本金延期</li>
+            <li class="menu-item"><i class="iconfont">&#xe7ae;</i>征信调整</li>
+        </ul>
+        <div class="service-info">
+            <div class="service-phone"><i class="iconfont">&#xe6b9;</i>95593</div>
+            <div class="service-time">
+                服务热线电话<br> 周一到周五 <br>8:30-17:30<br>(节假日除外)<br>
+                放假期间（1月1日-次年2月28日） 周一到周五 10:30-17:30
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="section-title">我的贷款</div>
+        <div class="action-buttons">
+            <button class="btn btn-red">还款测算工具</button>
+            <button class="btn btn-red">贷款承诺与约定书</button>
+            <button class="btn btn-red">2025免息及延期公告</button>
+        </div>
+        <div class="loan-cards">
+            <div class="loan-card">
+                <div class="card-title"><i class="iconfont ml red">&#xe6a2;</i><span>生源地2021-2022学年合同</span></div>
+                <div class="fl">
+                    <div class="card-info">
+                        <span class="card-label">合同金额</span>
+                        <span class="card-amount">¥8000</span>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-label">合同余额</span>
+                        <span class="card-amount">¥8000</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="card-btn"><a href="./401.html">详情</a></button>
+                    <button class="card-btn red"><a href="./401.html" class="white">提前还款申请</a></button>
+                    <button class="card-btn red"><a href="./401.html" class="white">电子合同</a></button>
+                    <button class="card-btn red"><a href="./401.html" class="white">受理证明</a></button>
+                </div>
+            </div>
+            <div class="loan-card">
+                <div class="card-title"><i class="iconfont red ml">&#xe6a2;</i>生源地2020-2021学年合同</div>
+                <div class="fl">
+                    <div class="card-info">
+                        <span class="card-label">合同金额</span>
+                        <span class="card-amount">¥8000</span>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-label">合同余额</span>
+                        <span class="card-amount">¥6000</span>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="card-btn"><a href="./401.html">详情</a></button>
+                    <button class="card-btn red"><a href="./401.html" class="white">提前还款申请</a></button>
+                    <button class="card-btn red"><a href="./401.html" class="white">电子合同</a></button>
+                    <button class="card-btn red"><a href="./401.html" class="white">受理证明</a></button>
+                </div>
+            </div>
+            <div class="loan-card">
+                <div class="card-title"><i class="iconfont red ml">&#xe6a2;</i>生源地2019-2020学年合同</div>
+                <div class="card-status">已结清!</div>
+                <div class="card-actions">
+                    <button class="card-btn">详情</button>
+                    <button class="card-btn red"><a href="./401.html" class="white">电子合同</a></button>
+                </div>
+            </div>
+            <div class="loan-card">
+                <div class="card-title"><i class="iconfont red ml">&#xe6a2;</i>生源地2018-2019学年合同</div>
+                <div class="card-status">已结清!</div>
+                <div class="card-actions">
+                    <button class="card-btn">详情</button>
+                    <button class="card-btn red"><a href="./401.html" class="white">电子合同</a></button>
+                </div>
+            </div>
+            <div class="loan-card text">
+               <svg t="1764078903426" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="1717" width="200" height="200"><path d="M512 958.016611c-119.648434 0-232.1288-46.367961-316.736783-130.559656-84.640667-84.255342-131.263217-196.255772-131.263217-315.455235 0-119.168499 46.624271-231.199892 131.232254-315.424271 84.607983-84.191695 197.088348-130.559656 316.736783-130.559656s232.1288 46.367961 316.704099 130.559656c84.67163 84.224378 131.263217 196.255772 131.263217 315.391587 0.032684 119.199462-46.591587 231.232576-131.263217 315.455235C744.1288 911.615966 631.648434 958.016611 512 958.016611zM512 129.983389c-102.623626 0-199.071738 39.743475-271.583282 111.936783-72.480581 72.12794-112.416718 168.063432-112.416718 270.079828s39.903454 197.951888 112.384034 270.047144c72.511544 72.191587 168.959656 111.936783 271.583282 111.936783 102.592662 0 199.071738-39.743475 271.583282-111.936783 72.480581-72.160624 112.416718-168.063432 112.384034-270.079828 0-102.016396-39.903454-197.919204-112.384034-270.016181C711.071738 169.759548 614.592662 129.983389 512 129.983389z" fill="#575B66" p-id="1718"></path><path d="M736.00086 480.00086 544.00086 480.00086 544.00086 288.00086c0-17.664722-14.336138-32.00086-32.00086-32.00086s-32.00086 14.336138-32.00086 32.00086l0 192L288.00086 480.00086c-17.664722 0-32.00086 14.336138-32.00086 32.00086s14.336138 32.00086 32.00086 32.00086l192 0 0 192c0 17.695686 14.336138 32.00086 32.00086 32.00086s32.00086-14.303454 32.00086-32.00086L544.00258 544.00086l192 0c17.695686 0 32.00086-14.336138 32.00086-32.00086S753.696546 480.00086 736.00086 480.00086z" fill="#575B66" p-id="1719"></path></svg>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
